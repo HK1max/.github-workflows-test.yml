@@ -1,0 +1,13 @@
+name: Test Velocita Server Intel
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-coda:
+    runs-on: macos-15-intel
+    steps:
+      - name: Verifica Accensione
+        run: |
+          echo "Il server Intel si e acceso correttamente!"
+          echo "Il problema non sei tu, la macchina funziona!"
